@@ -35,7 +35,7 @@ This regenerates every number and figure in the report (Parts 1–3). Options:
 | Option | Effect |
 |---|---|
 | `--data-dir PATH` | folder containing the three `.dat` files (default `data/`) |
-| `--part {1,2,3,all}` | run a single part (default `all`; Part 3 alone takes about 20 s) |
+| `--part {1,2,3,all}` | run a single part (default `all` |
 | `--output-dir PATH` | where results are written (default `results/`) |
 | `--show-plots` | also open the Part 1 figures interactively |
 
